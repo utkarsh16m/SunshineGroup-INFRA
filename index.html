@@ -1,1 +1,418 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunshine Group | Building Roads. Supplying Progress</title>
+<meta name="description" content="Sunshine Group provides construction material supply, road construction and civil construction services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #092B57;
+  --blue: #07509A;
+  --gold: #E6A51A;
+  --white: #ffffff;
+  --light: #f4f6f9;
+  --dark: #172333;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: var(--dark);
+  line-height: 1.7;
+}
+a { text-decoration: none; }
+
+/* HOME HEADER */
+.hero {
+  min-height: 570px;
+  background:
+    linear-gradient(rgba(5,25,52,.66), rgba(5,25,52,.72)),
+    url("home-banner.jpg") center/cover no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-bottom: 1px solid rgba(255,255,255,.25);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.brand img { height: 65px; width: auto; object-fit: contain; }
+.brand-name {
+  font-size: 23px;
+  font-weight: 800;
+  color: white;
+}
+.brand-name span { color: var(--gold); }
+nav { display: flex; flex-wrap: wrap; gap: 23px; }
+nav a {
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .3s;
+}
+nav a:hover { color: var(--gold); }
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 75px 20px;
+}
+.hero-content h1 {
+  font-size: clamp(34px, 6vw, 65px);
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+.hero-content h1 span { color: var(--gold); }
+.hero-content p {
+  font-size: 18px;
+  margin-top: 12px;
+  font-weight: 600;
+}
+.hero-content .gold-line {
+  width: 90px;
+  height: 4px;
+  background: var(--gold);
+  margin-top: 22px;
+}
+.section { padding: 75px 8%; }
+.section-title { text-align: center; margin-bottom: 38px; }
+.section-title h2 {
+  color: var(--navy);
+  font-size: 30px;
+  font-weight: 800;
+}
+.section-title span {
+  display: block;
+  width: 65px;
+  height: 4px;
+  background: var(--gold);
+  margin: 12px auto;
+}
+.section-title p { color: #687586; font-size: 14px; }
+
+/* INTRO */
+.intro {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 45px;
+  align-items: center;
+}
+.intro h2 {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+.intro p { margin-bottom: 14px; color: #596575; }
+.intro-image img {
+  width: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  border: 5px solid var(--gold);
+  border-radius: 4px;
+}
+
+/* SERVICES */
+.services { background: var(--light); }
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.card {
+  background: white;
+  padding: 28px 23px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 5px 22px rgba(0,0,0,.07);
+  transition: .3s;
+}
+.card:hover { transform: translateY(-5px); }
+.card h3 { color: var(--navy); margin-bottom: 10px; font-size: 18px; }
+.card p { color: #687586; font-size: 14px; }
+
+/* ABOUT */
+.about { background: white; }
+.values {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+.value {
+  background: var(--navy);
+  color: white;
+  padding: 22px 12px;
+  text-align: center;
+  border-bottom: 3px solid var(--gold);
+  font-weight: 700;
+}
+
+/* PROJECTS */
+.projects { background: var(--light); }
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.project {
+  background: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,.08);
+  overflow: hidden;
+  border-bottom: 4px solid var(--gold);
+}
+.project img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+.project h3 { color: var(--navy); padding: 17px 18px 4px; font-size: 17px; }
+.project p { color: #687586; padding: 0 18px 18px; font-size: 13px; }
+
+/* CLIENTS */
+.clients { text-align: center; }
+.client-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+.client-list img {
+  max-width: 150px;
+  max-height: 75px;
+  object-fit: contain;
+}
+
+/* CONTACT */
+.contact {
+  background: var(--navy);
+  color: white;
+}
+.contact .section-title h2 { color: white; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  text-align: center;
+}
+.contact-box {
+  padding: 25px 15px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-bottom: 3px solid var(--gold);
+}
+.contact-box h3 { color: var(--gold); margin-bottom: 10px; }
+.contact-box a { color: white; }
+footer {
+  background: #061c39;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 12px;
+}
+footer span { color: var(--gold); }
+
+@media(max-width: 850px) {
+  header { justify-content: center; text-align: center; }
+  nav { justify-content: center; }
+  .intro { grid-template-columns: 1fr; }
+  .card-grid, .project-grid { grid-template-columns: repeat(2, 1fr); }
+  .values { grid-template-columns: repeat(2, 1fr); }
+}
+@media(max-width: 560px) {
+  .hero { min-height: 540px; }
+  .brand { flex-direction: column; }
+  nav { gap: 13px; }
+  nav a { font-size: 11px; }
+  .card-grid, .project-grid, .contact-grid { grid-template-columns: 1fr; }
+  .section { padding: 55px 6%; }
+  .hero-content p { font-size: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <header>
+    <div class="brand">
+      <img src="logo.png" alt="Sunshine Group Logo">
+      <div class="brand-name">SUNSHINE <span>GROUP</span></div>
+    </div>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT US</a>
+      <a href="#services">SERVICES</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#contact">GET IN TOUCH</a>
+    </nav>
+  </header>
+
+  <div class="hero-content">
+    <h1>SUNSHINE <span>GROUP</span></h1>
+    <p>Building Roads. Supplying Progress.</p>
+    <div class="gold-line"></div>
+  </div>
+</section>
+
+<!-- WHO WE ARE -->
+<section class="section">
+  <div class="intro">
+    <div>
+      <h2>WHO WE ARE</h2>
+      <p><strong>A Trusted Partner in Construction Material Supply</strong></p>
+      <p>Sunshine Group is a construction and supply firm supporting infrastructure and development projects through dependable material supply and construction-related services.</p>
+      <p>With a focus on quality, reliability and operational excellence, we aim to build lasting business partnerships and contribute to infrastructure development.</p>
+    </div>
+    <div class="intro-image">
+      <img src="about-image.jpg" alt="Sunshine Group Construction Work">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="section-title">
+    <h2>OUR SERVICES</h2>
+    <span></span>
+    <p>Supporting infrastructure through quality materials and dependable work</p>
+  </div>
+  <div class="card-grid">
+    <div class="card">
+      <h3>Construction Material Supply</h3>
+      <p>Supply of sand, gitti, morang, stone aggregates and stone dust for construction projects.</p>
+    </div>
+    <div class="card">
+      <h3>Road Construction</h3>
+      <p>Material supply and construction-related support for road infrastructure projects.</p>
+    </div>
+    <div class="card">
+      <h3>Civil Construction</h3>
+      <p>Civil construction work and project support for infrastructure development.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="section-title">
+    <h2>ABOUT SUNSHINE GROUP</h2>
+    <span></span>
+    <p>Building Trust Through Quality and Commitment</p>
+  </div>
+  <p>Established in 2018, Sunshine Group operates from its head office in Lucknow, Uttar Pradesh. The firm works in construction material supply, road construction and civil construction, serving projects across multiple states.</p>
+
+  <div class="values">
+    <div class="value">INTEGRITY</div>
+    <div class="value">QUALITY</div>
+    <div class="value">RELIABILITY</div>
+    <div class="value">COMMITMENT</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+  <div class="section-title">
+    <h2>OUR PROJECTS</h2>
+    <span></span>
+    <p>Our work and contribution to infrastructure development</p>
+  </div>
+
+  <div class="project-grid">
+    <div class="project">
+      <img src="purvanchal.jpg" alt="Purvanchal Expressway">
+      <h3>Purvanchal Expressway</h3>
+      <p>Material supply and ground works.</p>
+    </div>
+    <div class="project">
+      <img src="gorakhpur.jpg" alt="Gorakhpur Link Expressway">
+      <h3>Gorakhpur Link Expressway</h3>
+      <p>Infrastructure project work.</p>
+    </div>
+    <div class="project">
+      <img src="bundelkhand.jpg" alt="Bundelkhand Expressway">
+      <h3>Bundelkhand Expressway</h3>
+      <p>Construction and material supply work.</p>
+    </div>
+    <div class="project">
+      <img src="civil-work.jpg" alt="Civil Construction">
+      <h3>Civil Construction</h3>
+      <p>Construction-related project work.</p>
+    </div>
+    <div class="project">
+      <img src="material-supply.jpg" alt="Material Supply">
+      <h3>Material Supply</h3>
+      <p>Supply of construction materials.</p>
+    </div>
+    <div class="project">
+      <img src="road-work.jpg" alt="Road Construction">
+      <h3>Road Construction</h3>
+      <p>Supporting road infrastructure projects.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="section clients">
+  <div class="section-title">
+    <h2>OUR ESTEEMED CLIENTS</h2>
+    <span></span>
+  </div>
+  <div class="client-list">
+    <img src="client1.png" alt="Client Logo 1">
+    <img src="client2.png" alt="Client Logo 2">
+    <img src="client3.png" alt="Client Logo 3">
+    <img src="client4.png" alt="Client Logo 4">
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="section-title">
+    <h2>GET IN TOUCH</h2>
+    <span></span>
+    <p>Connect with Sunshine Group</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-box">
+      <h3>OUR OFFICE</h3>
+      <p>Lucknow, Uttar Pradesh, India</p>
+    </div>
+    <div class="contact-box">
+      <h3>CALL US</h3>
+      <p><a href="tel:+918468018221">+91 8468018221</a></p>
+      <p><a href="tel:+919415239041">+91 9415239041</a></p>
+    </div>
+    <div class="contact-box">
+      <h3>EMAIL US</h3>
+      <p><a href="mailto:mishrau120@gmail.com">mishrau120@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 <span>Sunshine Group</span>. All Rights Reserved.
+  <br>Building Roads. Supplying Progress.
+</footer>
+
+</body>
+</html>
+
